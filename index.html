@@ -102,6 +102,9 @@
                 var element2 = document.getElementById('twitter');
                 element2.innerHTML = "<a id= \"twittersearch\" href=\"https://twitter.com/search?q=" + searchword + "&src=typed_query\" target=\"_blank\">twitter : " + searchword + "</a>";
 
+                var element8 = document.getElementById('yahooR');
+                element8.innerHTML = "<a id= \"yahooRsearch\" href=\"https://search.yahoo.co.jp/realtime/search?p=" + searchword + "\" target=\"_blank\">yahooリアルタイム : " + searchword + "</a>";
+                
                 var element3 = document.getElementById('instagram');
                 element3.innerHTML = "<a id= \"instagramsearch\" href=\"https://www.instagram.com/explore/search/keyword/?q=%23" + searchword +"\" target=\"_blank\">instagram : " + searchword + "</a>";
 
@@ -129,6 +132,7 @@
     <div id="searchresult">
         <div id="google"></div><br>
         <div id="twitter"></div><br>
+        <div id="yahooR"></div><br>
         <div id="instagram"></div><br>
         <div id="youtube"></div><br>
         <div id="tiktok"></div><br>
